@@ -1,0 +1,3 @@
+Welcome to the mustang- wiki!
+
+Mustang is an ancient forbidden kingdom, bordered by the Tibetan plateau and sheltered by some of world's tallest peaks, Annapurna and Dhaulagiri.in order to maintain The Tibetan traditions; strict regulations of tourists have been aided in. Upper Mustang was a restricted demilitarized area until 1992, which makes it one of the most preserved regions in the world due to its relative isolation from the outside world, with a majority of the population still speaking traditional languages. The name "Mustang" is derived from the Tibetan word meaning, "Plain of Aspiration." The Upper Mustang was only opened to foreigners in 1992 It is a popular area for trekking and can be visited year round.
